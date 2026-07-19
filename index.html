@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pet&Style | Istilo e Conforto para o seu Pet</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased font-sans">
+
+  <header class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-50 transition-all">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <a href="#" class="flex items-center gap-2 text-2xl font-black tracking-tight text-indigo-600 hover:opacity-90 transition-opacity">
+        <span class="bg-indigo-600 text-white p-1.5 rounded-xl text-xl">🐾</span>
+        Pet<span class="text-amber-500">&</span>Style
+      </a>
+      <nav>
+        <ul class="flex gap-6 font-semibold text-sm text-slate-600">
+          <li><a href="#produtos" class="hover:text-indigo-600 transition-colors py-2 block">Produtos</a></li>
+          <li><a href="#depoimentos" class="hover:text-indigo-600 transition-colors py-2 block">Depoimentos</a></li>
+          <li><a href="#contato" class="hover:text-indigo-600 transition-colors py-2 block">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="relative bg-slate-900 text-white overflow-hidden py-16 md:py-28">
+    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#4f46e5_1px,transparent_1px)] [background-size:16px_16px]"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-12 relative z-10">
+      <div class="max-w-xl text-center md:text-left space-y-6 flex flex-col items-center md:items-start">
+        <span class="inline-block bg-indigo-500/20 text-indigo-300 font-bold text-xs uppercase tracking-widest px-3 py-1 rounded-full">
+          Nova Coleção Outono/Inverno 
+        </span>
+        <h1 class="text-4xl md:text-6xl font-black tracking-tight leading-tight">
+          Seu pet com a personalidade que ele <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-orange-500">irradia</span>.
+        </h1>
+        <p class="text-base md:text-lg text-slate-300">
+          Unimos design moderno, alta costura e o máximo conforto ergonômico em acessórios e caminhas exclusivas para cães e gatos exigentes.
+        </p>
+        <div class="pt-4 w-full sm:w-auto">
+          <a href="#produtos" class="inline-block w-full sm:w-auto text-center bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-8 py-4 rounded-xl shadow-lg shadow-indigo-600/30 transition-all hover:-translate-y-0.5 active:translate-y-0">
+            Explorar Catálogo
+          </a>
+        </div>
+      </div>
+      
+      <div class="w-full md:w-1/2 flex justify-center">
+        <div class="relative group max-w-sm md:max-w-md w-full aspect-square">
+          <div class="absolute -inset-1 bg-gradient-to-r from-indigo-500 to-amber-500 rounded-3xl blur opacity-30 group-hover:opacity-50 transition duration-1000"></div>
+          <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&q=80&w=600" 
+               alt="Cachorro estiloso vestindo óculos e jaqueta" 
+               class="rounded-3xl shadow-2xl object-cover w-full h-full relative border border-slate-800">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="produtos" class="max-w-7xl mx-auto px-4 py-20 md:py-28">
+    <div class="text-center max-w-xl mx-auto mb-16">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mb-4">Destaques da Loja</h2>
+      <p class="text-slate-600">Peças selecionadas que combinam perfeitamente estética contemporânea e utilidade.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      
+      <div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col group">
+        <div class="overflow-hidden bg-slate-100 h-56 relative">
+          <img src="https://images.pexels.com/photos/11060021/pexels-photo-11060021.jpeg" alt="Caminha Minimalista" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute top-3 left-3 bg-indigo-600 text-white text-xs font-bold px-2.5 py-1 rounded-md">Premium</span>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Caminhas</span>
+            <h3 class="text-lg font-bold text-slate-900 leading-tight">Sofá Cama Minimalista</h3>
+            <p class="text-slate-600 text-sm line-clamp-2">Espuma com memória responsiva e tecido linho lavável de alta resistência.</p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-2xl font-black text-slate-900">R$ 5289,90</span>
+            <button class="bg-slate-900 hover:bg-indigo-600 text-white p-2.5 rounded-xl transition-colors" aria-label="Adicionar ao carrinho">🛒</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col group">
+        <div class="overflow-hidden bg-slate-100 h-56 relative">
+          <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&q=80&w=400" alt="Mordedor de Corda Nó" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Brinquedos</span>
+            <h3 class="text-lg font-bold text-slate-900 leading-tight">Mordedor Rope Macramê</h3>
+            <p class="text-slate-600 text-sm line-clamp-2">Feito em algodão orgânico trançado, auxilia na saúde bucal com muito estilo.</p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-2xl font-black text-slate-900">R$ 545,00</span>
+            <button class="bg-slate-900 hover:bg-indigo-600 text-white p-2.5 rounded-xl transition-colors" aria-label="Adicionar ao carrinho">🛒</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col group">
+        <div class="overflow-hidden bg-slate-100 h-56 relative">
+          <img src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?auto=format&fit=crop&q=80&w=400" alt="Arranhador Escandinavo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute top-3 left-3 bg-amber-500 text-slate-950 text-xs font-bold px-2.5 py-1 rounded-md">Exclusivo</span>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Móveis & Gatos</span>
+            <h3 class="text-lg font-bold text-slate-900 leading-tight">Arranhador Escandinavo</h3>
+            <p class="text-slate-600 text-sm line-clamp-2">Estrutura em madeira tratada de reflorestamento e corda de sisal tingida naturalmente.</p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-2xl font-black text-slate-900">R$ 1319,90</span>
+            <button class="bg-slate-900 hover:bg-indigo-600 text-white p-2.5 rounded-xl transition-colors" aria-label="Adicionar ao carrinho">🛒</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col group">
+        <div class="overflow-hidden bg-slate-100 h-56 relative">
+          <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&q=80&w=400" alt="Guia Couro Ecológico" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Acessórios</span>
+            <h3 class="text-lg font-bold text-slate-900 leading-tight">Kit Guia e Peitoral Urban</h3>
+            <p class="text-slate-600 text-sm line-clamp-2">Metais com acabamento fosco e fita de poliéster ultra resistente e confortável.</p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-2xl font-black text-slate-900">R$ 124,90</span>
+            <button class="bg-slate-900 hover:bg-indigo-600 text-white p-2.5 rounded-xl transition-colors" aria-label="Adicionar ao carrinho">🛒</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="depoimentos" class="bg-amber-50 py-20 md:py-28">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center max-w-xl mx-auto mb-16">
+        <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight mb-4">Aprovado por quem importa</h2>
+        <p class="text-slate-600">Histórias reais de tutores apaixonados por design e que prezam pelo conforto de seus parceiros.</p>
+      </div>
+
+      <div class="flex flex-col lg:flex-row gap-8 justify-center items-stretch">
+        
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-amber-100 flex-1 max-w-md mx-auto lg:mx-0 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="text-amber-400 text-xl">⭐⭐</div>
+            <p class="text-slate-600 italic leading-relaxed">
+              "Achei que o sofá cama minimalista seria apenas bonito, mas a qualidade do tecido é impecável. O Frederico adotou imediatamente e combina com a decoração da minha sala."
+            </p>
+          </div>
+          <div class="mt-8 flex items-center gap-4 border-t border-slate-50 pt-4">
+            <div class="h-12 w-12 rounded-full bg-indigo-600 text-white flex items-center justify-center font-bold text-sm tracking-wide">AM</div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-sm">Amanda M.</h4>
+              <p class="text-xs text-slate-500">Tutora do Frederico (Bulldog)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-amber-100 flex-1 max-w-md mx-auto lg:mx-0 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="text-amber-400 text-xl">⭐⭐⭐⭐</div>
+            <p class="text-slate-600 italic leading-relaxed">
+              "A guia Urban traz uma segurança incrível na hora do passeio e não machuca as mãos. Sem falar no design fosco dos mosquetões que é lindo!"
+            </p>
+          </div>
+          <div class="mt-8 flex items-center gap-4 border-t border-slate-50 pt-4">
+            <div class="h-12 w-12 rounded-full bg-amber-500 text-slate-950 flex items-center justify-center font-bold text-sm tracking-wide">TL</div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-sm">Thiago L.</h4>
+              <p class="text-xs text-slate-500">Tutor da Pipoca (Vira-lata)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-amber-100 flex-1 max-w-md mx-auto lg:mx-0 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="text-amber-400 text-xl">⭐⭐⭐⭐⭐</div>
+            <p class="text-slate-600 italic leading-relaxed">
+              "Minhas gatas destruíam as poltronas até eu comprar o arranhador escandinavo. Elas adoraram a textura do sisal e o móvel é super pesado, não tomba."
+            </p>
+          </div>
+          <div class="mt-8 flex items-center gap-4 border-t border-slate-50 pt-4">
+            <div class="h-12 w-12 rounded-full bg-slate-900 text-white flex items-center justify-center font-bold text-sm tracking-wide">CR</div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-sm">Camila R.</h4>
+              <p class="text-xs text-slate-500">Tutora da Mia e Cleo (Gatas)</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="max-w-7xl mx-auto px-4 py-20 md:py-28">
+    <div class="bg-slate-900 text-white rounded-3xl shadow-2xl overflow-hidden grid grid-cols-1 md:grid-cols-2">
+      
+      <div class="p-8 md:p-16 bg-gradient-to-br from-slate-900 via-slate-900 to-indigo-950 flex flex-col justify-between gap-12">
+        <div class="space-y-6">
+          <h2 class="text-3xl font-extrabold tracking-tight">Vamos conversar?</h2>
+          <p class="text-slate-400 leading-relaxed">
+            Dúvidas sobre tamanhos personalizados, envios ou trocas? Deixe sua mensagem ou entre em contato direto pelos nossos canais oficiais.
+          </p>
+          
+          <div class="space-y-4 pt-4">
+            <div class="flex items-center gap-4 group">
+              <span class="bg-slate-800 p-3 rounded-xl group-hover:bg-indigo-600 transition-colors">📧</span>
+              <span class="text-slate-300 font-medium text-sm md:text-base">escreva1@petandstyle.com.br</span>
+            </div>
+            <div class="flex items-center gap-4 group">
+              <span class="bg-slate-800 p-3 rounded-xl group-hover:bg-indigo-600 transition-colors">📞</span>
+              <span class="text-slate-300 font-medium text-sm md:text-base">(11) 9999-1111</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="text-xs text-slate-500 border-t border-slate-800 pt-6">
+          &copy; 2026 Pet&Style S.A. Todos os direitos reservados. Design focado em bem-estar e isso ai.
+        </div>
+      </div>
+
+      <form class="p-8 md:p-16 bg-white text-slate-800 space-y-5" onsubmit="event.preventDefault(); alert('Obrigado! Entraremos em contato em até 24h.');">
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Seu Nome completo</label>
+          <input type="text" required placeholder="Ex: João Silva" 
+                 class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 outline-none transition-all placeholder:text-slate-400">
+        </div>
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">E-mail de Contato</label>
+          <input type="email" required placeholder="Ex: joao@email.com" 
+                 class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 outline-none transition-all placeholder:text-slate-400">
+        </div>
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Sua Mensagem</label>
+          <textarea rows="4" required placeholder="Como podemos ajudar você e seu pet?" 
+                    class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 outline-none transition-all placeholder:text-slate-400 resize-none"></textarea>
+        </div>
+        <button type="submit" 
+                class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-4 rounded-xl transition-colors shadow-md shadow-indigo-600/10">
+          Enviar Mensagem
+        </button>
+      </form>
+
+    </div>
+  </section>
+
+</body>
+</html>
